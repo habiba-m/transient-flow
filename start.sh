@@ -3,7 +3,7 @@
 set -e
 cd "$(dirname "$0")"
 trap 'kill 0' EXIT INT TERM
-python -m uvicorn backend.flow_api:app --port 8002 &
-python -m uvicorn backend.toy_api:app --port 8001 &
-(cd backend && python -m uvicorn main:app --port 8000) &
+python3 -m uvicorn backend.flow_api:app --port 8002 &
+python3 -m uvicorn backend.toy_api:app --port 8001 &
+(cd backend && python3 -m uvicorn main:app --port 8000) &
 npm run dev

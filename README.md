@@ -188,13 +188,3 @@ training schedules on m02.
 React, Vite, Three.js · FastAPI, Uvicorn, SQLite · PyTorch, NumPy, SciPy, Matplotlib · OpenFOAM on
 UVA Rivanna (A100).
 
-## AI assistance
-
-Claude (Anthropic) was used for code development (the Physics-Attention encoder, mirror
-augmentation, export/analysis scripts, the Transient Flow tab and its API), debugging and drafting
-documentation. ChatGPT was used earlier in the project for debugging and documentation. All
-experiments were run, checked and interpreted by the author. Details are in the report.
-
----
-
-DS 7400 Deep Learning · University of Virginia, School of Data Science
