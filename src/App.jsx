@@ -2,6 +2,7 @@ import { useState } from "react";
 import CarApp from "./CarApp";
 import ToyDataset from "./components/ToyDataset";
 import FlowLab from "./components/FlowLab";
+import ErrorBoundary from "./ErrorBoundary";
 import "./App.css";
 
 function App() {
@@ -44,7 +45,11 @@ function App() {
         </div>
 
         {activeTab === "toy" && <ToyDataset />}
-        {activeTab === "flow" && <FlowLab />}
+        {activeTab === "flow" && (
+          <ErrorBoundary name="the Transient Flow tab">
+            <FlowLab />
+          </ErrorBoundary>
+        )}
       </div>
     </div>
   );
